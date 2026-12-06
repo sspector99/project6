@@ -7,29 +7,20 @@
     <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'" >
     <title>Hello from Electron renderer!</title>
     <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="stylesheet" href="./dist/bundle.css">
-    <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      padding: 24px;
-      /* Customize your M3 theme colors using CSS variables */
-      --md-sys-color-primary: #6750A4;
-      --md-sys-color-on-primary: #FFFFFF;
-    }
-    .row {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      margin-top: 16px;
-    }
-  </style>
+    <link rel="stylesheet" href="./dist/renderer.css">
   </head>
   <body>
-    <h1>Hello Material 3</h1>
 
-    
+  <m3e-nav-rail id="nav-rail">
+    <m3e-icon-button toggle>
+      <m3e-icon slot="selected" name="menu"></m3e-icon>
+      <m3e-icon name="menu_open"></m3e-icon>
+      <m3e-nav-rail-toggle for="nav-rail"></m3e-nav-rail-toggle>
+    </m3e-icon-button>
+    <m3e-nav-item><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item>
+    <m3e-nav-item><m3e-icon slot="icon" name="sports_esports"></m3e-icon>Backlog</m3e-nav-item>
+  </m3e-nav-rail>
 
-  <script src="./dist/bundle.js"></script>
-
+  <script src="./dist/renderer.js"></script>
   </body>
 </html>

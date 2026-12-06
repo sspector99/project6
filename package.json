@@ -24,6 +24,7 @@
     "esbuild@0.28.2": true
   },
   "dependencies": {
+    "@m3e/web": "^2.14.1",
     "@material/web": "^2.5.0",
     "material-symbols": "^0.50.0"
   }
