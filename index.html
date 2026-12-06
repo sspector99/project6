@@ -11,15 +11,35 @@
   </head>
   <body>
 
-  <m3e-nav-rail id="nav-rail">
-    <m3e-icon-button toggle>
-      <m3e-icon slot="selected" name="menu"></m3e-icon>
-      <m3e-icon name="menu_open"></m3e-icon>
-      <m3e-nav-rail-toggle for="nav-rail"></m3e-nav-rail-toggle>
-    </m3e-icon-button>
-    <m3e-nav-item><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item>
-    <m3e-nav-item><m3e-icon slot="icon" name="sports_esports"></m3e-icon>Backlog</m3e-nav-item>
-  </m3e-nav-rail>
+    <m3e-nav-rail id="nav-rail">
+        <m3e-icon-button toggle>
+          <m3e-icon slot="selected" name="menu"></m3e-icon>
+          <m3e-icon name="menu_open"></m3e-icon>
+          <m3e-nav-rail-toggle for="nav-rail"></m3e-nav-rail-toggle>
+        </m3e-icon-button>
+        <m3e-nav-item><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item>
+        <m3e-nav-item><m3e-icon slot="icon" name="sports_esports"></m3e-icon>Backlog</m3e-nav-item>
+      </m3e-nav-rail>
+
+    <main class="page-container">
+
+      <!-- Page 1: Home -->
+      <section id="page-home" class="page">
+
+      <m3e-heading variant="display" size="large">Home</m3e-heading>
+
+      </section>
+
+      <!-- Page 2: Backlog -->
+      <section id="page-home" class="page">
+
+      <m3e-heading variant="display" size="large">Backlog</m3e-heading>
+
+      </section>
+
+    </main>
+
+  
 
   <script src="./dist/renderer.js"></script>
   </body>
