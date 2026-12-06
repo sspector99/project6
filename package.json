@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "build": "esbuild src/renderer.js --bundle --loader:.woff2=file --outdir=dist",
+    "watch": "esbuild src/renderer.js --bundle --loader:.woff2=file --outdir=dist --watch",
+    "dev": "concurrently \"npm run watch\" \"electron .\"",
+    "start": "npm run build && electron .",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -11,9 +14,17 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "electron": "^41.7.1"
+    "concurrently": "^10.1.0",
+    "electron": "^45.6.1",
+    "electron-reload": "^2.0.0-alpha.1",
+    "esbuild": "^0.28.2"
   },
   "allowScripts": {
-    "electron@41.7.1": true
+    "electron@41.7.1": true,
+    "esbuild@0.28.2": true
+  },
+  "dependencies": {
+    "@material/web": "^2.5.0",
+    "material-symbols": "^0.50.0"
   }
 }
