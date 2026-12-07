@@ -1,10 +1,10 @@
 {
   "name": "project6",
   "version": "1.0.0",
-  "main": "main.js",
+  "main": "src/backend/main.js",
   "scripts": {
-    "build": "esbuild src/renderer.js --bundle --loader:.woff2=file --outdir=dist",
-    "watch": "esbuild src/renderer.js --bundle --loader:.woff2=file --outdir=dist --watch",
+    "build": "esbuild src/renderer/renderer.js --bundle --loader:.woff2=file --outdir=dist",
+    "watch": "esbuild src/renderer/renderer.js --bundle --loader:.woff2=file --outdir=dist --watch",
     "dev": "concurrently \"npm run watch\" \"electron .\"",
     "start": "npm run build && electron .",
     "test": "echo \"Error: no test specified\" && exit 1"

@@ -3,11 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" >
-    <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'" >
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://googleapis.com; font-src 'self' https://gstatic.com;" >
     <title>Hello from Electron renderer!</title>
-    <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="stylesheet" href="./dist/renderer.css">
+    <link rel="stylesheet" href="../../dist/renderer.css">
   </head>
   <body>
 
@@ -20,7 +18,6 @@
       <m3e-nav-item id="nav-item-home" value="home" selected><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item>
       <m3e-nav-item id="nav-item-backlog" value="backlog"><m3e-icon slot="icon" name="sports_esports"></m3e-icon>Backlog</m3e-nav-item>
       <m3e-nav-item id="nav-item-explore" value="explore"><m3e-icon slot="icon" name="explore"></m3e-icon>Explore</m3e-nav-item>
-      <m3e-nav-item id="nav-item-item3" value="item3"><m3e-icon slot="icon" name="sports_esports"></m3e-icon>item3</m3e-nav-item>
     </m3e-nav-rail>
 
     <div class="page-container">
@@ -77,6 +74,6 @@
 
   
 
-  <script src="./dist/renderer.js"></script>
+  <script src="../../dist/renderer.js"></script>
   </body>
 </html>
