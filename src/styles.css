@@ -1,5 +1,4 @@
 :root {
-    color-scheme: light;
 
     --md-sys-color-primary: rgb(65 95 145);
     --md-sys-color-surface-tint: rgb(65 95 145);
@@ -50,10 +49,13 @@
     --md-sys-color-surface-container: rgb(237 237 244);
     --md-sys-color-surface-container-high: rgb(231 232 238);
     --md-sys-color-surface-container-highest: rgb(226 226 233);
+}
 
-    color-scheme: dark;
+@media (prefers-color-scheme: dark) {
 
-    --md-sys-color-primary: rgb(170 199 255);
+    :root {
+
+            --md-sys-color-primary: rgb(170 199 255);
     --md-sys-color-surface-tint: rgb(170 199 255);
     --md-sys-color-on-primary: rgb(10 48 95);
     --md-sys-color-primary-container: rgb(40 71 119);
@@ -102,6 +104,7 @@
     --md-sys-color-surface-container: rgb(29 32 36);
     --md-sys-color-surface-container-high: rgb(40 42 47);
     --md-sys-color-surface-container-highest: rgb(51 53 58);
+    }
 }
 
 body {
@@ -114,4 +117,16 @@ body {
 
 .page-container {
     flex-grow: 1;
+}
+
+.page {
+    display: none
+}
+
+.top-section {
+    display: inline-flex;
+}
+
+m3e-icon-button {
+    padding: 15px;
 }
