@@ -1,79 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-  <head>
-    <meta charset="UTF-8">
-    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://googleapis.com; font-src 'self' https://gstatic.com;" >
-    <title>Hello from Electron renderer!</title>
-    <link rel="stylesheet" href="../../dist/renderer.css">
-  </head>
-  <body>
+	<head>
+		<meta charset="UTF-8" />
+		<!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+		<meta
+			http-equiv="Content-Security-Policy"
+			content="default-src 'self'; style-src 'self' 'unsafe-inline' https://googleapis.com; font-src 'self' https://gstatic.com;"
+		/>
+		<title>Hello from Electron renderer!</title>
+		<link rel="stylesheet" href="../../dist/renderer.css" />
+	</head>
+	<body>
+		<m3e-nav-rail id="nav-rail">
+			<m3e-icon-button toggle>
+				<m3e-icon slot="selected" name="menu"></m3e-icon>
+				<m3e-icon name="menu_open"></m3e-icon>
+				<m3e-nav-rail-toggle for="nav-rail"></m3e-nav-rail-toggle>
+			</m3e-icon-button>
+			<m3e-nav-item id="nav-item-home" value="home" selected
+				><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item
+			>
+			<m3e-nav-item id="nav-item-backlog" value="backlog"
+				><m3e-icon slot="icon" name="sports_esports"></m3e-icon
+				>Backlog</m3e-nav-item
+			>
+			<m3e-nav-item id="nav-item-explore" value="explore"
+				><m3e-icon slot="icon" name="explore"></m3e-icon>Explore</m3e-nav-item
+			>
+		</m3e-nav-rail>
 
-    <m3e-nav-rail id="nav-rail">
-      <m3e-icon-button toggle>
-        <m3e-icon slot="selected" name="menu"></m3e-icon>
-        <m3e-icon name="menu_open"></m3e-icon>
-        <m3e-nav-rail-toggle for="nav-rail"></m3e-nav-rail-toggle>
-      </m3e-icon-button>
-      <m3e-nav-item id="nav-item-home" value="home" selected><m3e-icon slot="icon" name="home"></m3e-icon>Home</m3e-nav-item>
-      <m3e-nav-item id="nav-item-backlog" value="backlog"><m3e-icon slot="icon" name="sports_esports"></m3e-icon>Backlog</m3e-nav-item>
-      <m3e-nav-item id="nav-item-explore" value="explore"><m3e-icon slot="icon" name="explore"></m3e-icon>Explore</m3e-nav-item>
-    </m3e-nav-rail>
+		<div class="page-container">
+			<!-- Page 1: Home -->
 
-    <div class="page-container">
+			<div id="page-home" class="page">
+				<div class="top-section">
+					<m3e-heading variant="display" size="large">Home</m3e-heading>
+				</div>
+			</div>
 
-      <!-- Page 1: Home -->
+			<!-- Page 2: Backlog -->
+			<div id="page-backlog" class="page">
+				<div class="top-section">
+					<m3e-heading variant="display" size="large">Backlog</m3e-heading>
+				</div>
+			</div>
 
-      <div id="page-home" class="page">
+			<!-- Page 3: Explore -->
+			<div id="page-explore" class="page">
+				<div class="top-section">
+					<m3e-heading variant="display" size="large">Explore</m3e-heading>
+				</div>
+				<div id="explore-page-content" class="page-content"></div>
+			</div>
+		</div>
 
-        <div class="top-section">
-
-          <div class="nav-icon-container"></div>
-
-          <m3e-heading variant="display" size="large">Home</m3e-heading>
-
-        </div>
-
-      </div>
-
-      <!-- Page 2: Backlog -->
-      <div id="page-backlog" class="page">
-
-        <div class="top-section">
-
-          <div class="nav-icon-container">
-
-            <m3e-icon-button id="home-btn" variant="tonal"><m3e-icon name="home"></m3e-icon></m3e-icon-button>
-
-          </div>
-
-          <m3e-heading variant="display" size="large">Backlog</m3e-heading>
-
-        </div>
-
-      </div>
-
-      <!-- Page 3: Explore -->
-      <div id="page-explore" class="page">
-
-        <div class="top-section">
-
-          <div class="nav-icon-container">
-
-            <m3e-icon-button id="home-btn" variant="tonal"><m3e-icon name="home"></m3e-icon></m3e-icon-button>
-
-          </div>
-
-          <m3e-heading variant="display" size="large">Explore</m3e-heading>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  
-
-  <script src="../../dist/renderer.js"></script>
-  </body>
+		<script src="../../dist/renderer.js"></script>
+	</body>
 </html>
